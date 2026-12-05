@@ -1,1 +1,74 @@
+DOCUMENTAÇÃO INTEGRADA DE PROJETO
+OPERAÇÃO NATAL 2026 — AGÊNCIA KLI SITES
+Curso Técnico em Desenvolvimento de Sistemas (2º Módulo) | Disciplina: Desenvolvimento Front-End
+Da Ideação de Negócio (Scrum & Kanban) à Prototipação e Entrega do Produto Final (CaMendes)
+Apresentação e Contexto Acadêmico do Projeto
+Este documento registra a jornada completa do projeto prático desenvolvido na disciplina de Desenvolvimento Front-End do 2º módulo do Curso Técnico em Desenvolvimento de Sistemas (Turma DS08 — Meta Escola de Formação Técnica). Conceitualmente lançada pelo professor Juliano como 'Atividade: Projeto Black Friday com Scrum', a proposta foi estrategicamente adaptada pela equipe para a Operação Natal 2026, aproveitando o calendário comercial de dezembro e a alta demanda do varejo e serviços de fim de ano.
+Mais do que codificar uma página estática, o desafio exigiu atuar como uma agência digital real desde o zero: analisar o mercado, escolher nichos lucrativos, estruturar uma oferta comercial viável, desenhar protótipos de baixa e alta fidelidade alinhados entre si e entregar um modelo de Landing Page funcional em HTML5, CSS3 e JavaScript minimalista, versionado no GitHub e publicado na Netlify como peça de portfólio.
+1. A Agência Fictícia e Organização Scrum
+Para conduzir o projeto de ponta a ponta, foi criada a agência digital fictícia KLI Sites, especializada no desenvolvimento ágil de Landing Pages de alta conversão para negócios locais, profissionais liberais e infoprodutores. A equipe organizou-se sob o framework Scrum aliado à gestão visual Kanban, garantindo ciclos curtos de validação e entregas contínuas.
+Integrante
+Papel Scrum
+Atribuições e Entregas no Projeto
+Kallyla Victória
+Product Owner (PO)
+Definição da visão do produto, priorização do Product Backlog, pesquisa de mercado e validação da oferta comercial de Natal.
+Isadora dos Santos
+Scrum Master (SM)
+Facilitação das cerimônias ágeis (Planning, Daily, Review e Retrospectiva), gestão do quadro Kanban e controle de prazos.
+Lucimar Santos
+Desenvolvedora (Dev)
+Prototipação (baixa e alta fidelidade), arquitetura semântica em HTML5, estilização responsiva em CSS3, interatividade em JS e deploy no GitHub/Netlify.
+2. Análise de Mercado (Transição Black Friday → Natal 2026)
+A transição da Black Friday (27 de novembro) para a campanha de Natal 2026 ampliou o horizonte comercial do projeto. Em dezembro, o comportamento do consumidor brasileiro é impulsionado pela injeção do 13º salário, pela busca de presentes personalizados, pelo autocuidado para as festas de fim de ano e pela rapidez do pagamento via Pix ou cartão parcelado (HOSTINGER, 2026).
+    • Beleza, Cosméticos e Cuidados Pessoais (Foco Principal): Altíssima procura por kits presenteáveis, rituais capilares e vouchers estéticos divulgados por estúdios e criadores locais (HOSTINGER, 2026).
+    • Mercado Pet: Tutores preparam seus animais para as festas e viagens de fim de ano, buscando kits de mimos, banho e tosa e planos de cuidado.
+    • Educação Digital, IA e Automação: Público que aproveita o fim de ano para investir em qualificação profissional e produtividade para 2027.
+A definição precisa do Perfil de Cliente Ideal (ICP) aliada às boas práticas de conversão em Landing Pages permitiu direcionar o projeto para pequenos negócios que ainda vendem apenas pelo Direct do Instagram e perdem vendas por atendimento manual lento (SALESFORCE, 2026; GASPAR, 2026; LIMA, 2026).
+3. Público-Alvo, Persona e Caso Modelo (CaMendes)
+Para materializar a solução e construir uma página demonstrativa real para apresentar aos clientes, a equipe selecionou como nicho prioritário Beleza e Cuidados Pessoais e criou a marca modelo CaMendes — Beleza & Carinho, inspirada na persona:
+    • Persona — Camila Mendes (34 anos): Proprietária de um estúdio de beleza e criadora de conteúdo local. Vende kits especiais de cuidados capilares, rituais de beleza, mimos para quem ama pets e vales-presente de Natal/Réveillon.
+    • Principal Dor: Agenda de dezembro lotada e dezenas de mensagens repetitivas no Direct do Instagram perguntando valores e disponibilidade; precisa de uma página acolhedora e objetiva que apresente os kits e leve o cliente direto para o WhatsApp.
+4. Tipos de Site, Oferta Comercial e Proposta de Valor
+    • Modelos Oferecidos pela KLI Sites: (1) Landing Page de Oferta Única Especial de Natal; (2) Página de Produto/Coleção em Destaque + Links Sociais (modelo codificado para a CaMendes); e (3) Página de Pacote de Serviços / Assinatura Anual.
+    • Escopo da Oferta: Desenvolvimento completo de 1 Landing Page responsiva (HTML5, CSS3 e JavaScript), copywriting persuasivo, integração dinâmica com WhatsApp e publicação online.
+    • Preço e Condições: R$ 750,00 (valor único), aceitando Pix, cartão de crédito parcelado, débito e boleto.
+    • Prazo, Bônus e Garantia: Entrega em até 20 dias corridos; bônus de plantão técnico dedicado na semana decisiva do Natal (21 a 24/12); garantia de 15 dias pós-entrega.
+Proposta de Valor Única — KLI Sites
+"Ideias que conectam, sites que transformam!" — Entregamos sua Landing Page profissional de Natal pronta para converter visitantes em clientes no WhatsApp por R$ 750,00, com pagamento facilitado e suporte técnico na semana mais importante de vendas do ano.
 
+5. Estratégia de Prospecção, Divulgação, Objeções e Metas
+    • Como Vender Sem Carteira Prévia: Prospecção ativa consultiva via Direct do Instagram e Google Meu Negócio (meta de 15 contatos/dia útil = 5 por integrante), enviando o link da página modelo hospedada na Netlify como demonstração visual antes mesmo do fechamento.
+    • Divulgação: Perfil @klisites no Instagram (carrosséis, Reels e Stories) combinado com cartões/panfletos físicos com QR Code distribuídos no comércio local.
+    • Contorno de Objeções: Argumentos estruturados para 'está caro' (retorno com 2 ou 3 kits vendidos), 'já tenho Instagram' (economia de tempo no atendimento e foco sem distrações) e 'não dá tempo' (estrutura pré-pronta com entrega ágil).
+    • Metas do Ciclo de 30 Dias: 300 abordagens ativas, fechamento de 4 contratos (faturamento bruto de R$ 3.000,00) e acompanhamento contínuo via Quadro Kanban (Backlog, Em Andamento, Em Revisão e Concluído).
+6. Desenvolvimento Front-End: Da Prototipação ao Produto Final
+Um dos pontos centrais de aprendizado técnico na disciplina de Desenvolvimento Front-End foi garantir a coerência visual e estrutural ('conversa' entre etapas) desde o rascunho inicial até o código final apresentado ao cliente.
+Etapa 1: Protótipo de Baixa Fidelidade (Wireframe Estrutural)
+Na primeira etapa, o foco foi exclusivamente a arquitetura da informação, hierarquia de leitura e fluxo de navegação (mobile-first e desktop), utilizando apenas caixas, linhas, marcações de espaço reservado (placeholders) para imagens e textos curtos, sem distrações de cores ou acabamento gráfico:
+    • Fluxo definido: Cabeçalho com navegação rápida → Hero com mensagem principal e CTA → Grade de 4 categorias de presentes/kits → Bloco de 3 diferenciais da experiência → Lista de 4 perguntas frequentes (FAQ) → Banner final de conversão para WhatsApp e rodapé social.
+
+
+Etapa 2: Protótipo de Alta Fidelidade (Identidade Visual)
+Na segunda etapa, a mesma estrutura do wireframe ganhou identidade visual completa para a campanha 'Natal com carinho — CaMendes', definindo tipografia editorial (Playfair Display para títulos e DM Sans para leitura), espaçamentos e uma paleta natalina sofisticada e acolhedora:
+    • Paleta de Cores Aplicada: Verde Natalino (#1e5631) e Verde Profundo (#153f30) para transmitir cuidado e elegância; Vermelho (#8b0000) para destaques e chamada final de contato; Dourado (#d4af37) para detalhes e botões; Creme (#faf7ed) e Branco Quente (#fffdf7) para conforto visual na leitura.
+
+
+Etapa 3 e 4: Implementação Front-End, GitHub e Hospedagem na Netlify
+Na etapa final de construção, o protótipo de alta fidelidade foi convertido em código limpo, leve e reutilizável, pensado para apresentação comercial ao cliente sem necessidade de infraestrutura complexa:
+    • HTML5 Semântico (index.html): Uso estruturado de header, nav, main, section, article, details/summary (FAQ nativo acessível) e footer, garantindo boa organização do conteúdo e acessibilidade (atributos aria-label e aria-expanded).
+    • CSS3 Responsivo (styles.css): Uso de variáveis CSS (:root), CSS Grid e Flexbox para adaptação fluida entre celulares, tablets e desktops, ilustrações puras em CSS (caixas de presente e frascos no Hero), animações sutis e suporte a prefers-reduced-motion.
+    • JavaScript Minimalista (script.js): Código enxuto sem dependências externas, responsável por: (a) abrir e fechar o menu mobile com suporte à tecla Escape; (b) atualizar automaticamente o ano no rodapé; e (c) personalizar dinamicamente a mensagem do link do WhatsApp conforme o cartão de kit escolhido pelo visitante (atributo data-interest).
+    • Versionamento no GitHub e Deploy na Netlify: Todo o código-fonte foi organizado e versionado em repositório no GitHub (perfil lsdevweb) e conectado à Netlify para publicação instantânea, gerando um link público navegável para demonstração comercial em reuniões e composição do portfólio da agência KLI Sites.
+7. Retrospectiva: Desafios e Aprendizados da Equipe
+A execução deste projeto representou uma experiência simultaneamente desafiadora e gratificante para a formação técnica da equipe no 2º módulo de Desenvolvimento de Sistemas:
+    • Principais Desafios Superados: Alinhar a visão de negócio com o escopo técnico em um prazo curto; adaptar toda a estratégia da Black Friday para o Natal 2026 sem perder coerência; e corrigir a comunicação entre o wireframe de baixa fidelidade, o protótipo de alta fidelidade e o código final para que o cliente enxergasse evolução lógica entre cada etapa.
+    • Conquistas e Valor Agregado: Vivenciar na prática os papéis do Scrum (PO, Scrum Master e Dev), transformar requisitos comerciais em código Front-End responsivo, publicar uma aplicação real na Netlify e perceber que um desenvolvedor completo precisa entender tanto de código quanto da dor do cliente que vai comprar a solução.
+8. Referências (Normas ABNT)
+ANDERSON, Lorin W.; KRATHWOHL, David R. (org.). A taxonomy for learning, teaching, and assessing: a revision of Bloom's taxonomy of educational objectives. New York: Longman, 2001.
+GASPAR, Nathalia. Os 14 melhores exemplos de Landing Page que você precisa conhecer. Blog HubSpot Brasil, 28 nov. 2026. Disponível em: <https://br.hubspot.com/blog/marketing/exemplos-landing-page>. Acesso em: 1 dez. 2026.
+HOSTINGER. Produtos mais vendidos na internet: 40 opções para vender online em 2026. Hostinger Tutoriais, 2026. Disponível em: <https://www.hostinger.com/br/tutoriais/produtos-mais-vendidos-na-internet>. Acesso em: 24 nov. 2026.
+LIMA, Ana Paula. Landing page profissional: 4 exemplos de páginas que ajudam a converter visitantes em clientes. EcoWebDesign, 9 nov. 2026. Disponível em: <https://www.ecowebdesign.com.br/artigos/36767-landing-page-profissional-4-exemplos-de-paginas-que-ajudam-a-converter-visitantes-em-clientes>. Acesso em: 1 dez. 2026.
+OSTERWALDER, Alexander et al. Value proposition design: como construir propostas de valor inovadoras. São Paulo: HSM, 2014.
+SALESFORCE. Perfil de Cliente Ideal (ICP): o que é e como definir? Blog Salesforce Brasil, 2026. Disponível em: <https://www.salesforce.com/br/blog/icp-perfil-de-cliente-ideal/>. Acesso em: 24 nov. 2026.
+SCHWABER, Ken; SUTHERLAND, Jeff. O guia do Scrum: o guia definitivo para o Scrum: as regras do jogo. [S. l.]: Scrum.org, 2020. Disponível em: <https://scrumguides.org>. Acesso em: 9 nov. 2026.
